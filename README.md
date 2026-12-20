@@ -6,7 +6,8 @@ The patches and plugins that [Borealis](https://github.com/blankedblaze-a11y/Bor
 
 ## Patches
 
-Fixed builds of AuroraOS, made from the official `AURORAOS.BIN` of one release. Each is a small `.bps` patch in this repo's Releases, checked by SHA-256 before and after patching.
+Fixed builds of AuroraOS, made from the official `AURORAOS.BIN` of one release.
+Each is a small `.bps` patch in this repo's Releases, checked by SHA-256 before and after patching.
 
 | Patch | For | What it fixes |
 |---|---|---|
@@ -14,7 +15,8 @@ Fixed builds of AuroraOS, made from the official `AURORAOS.BIN` of one release. 
 
 ## Plugins
 
-Aurora Menu plugins (`.bin` files for `SD:/Aurora/amenu/`). None yet.
+Aurora Menu plugins
+(`.bin` files for `SD:/Aurora/amenu/`). None yet.
 
 ## Source
 
@@ -22,4 +24,9 @@ AuroraOS is GPL-3.0. The changes these patches make are in `aurora_patch.py`: ru
 
 ## Using these without Borealis
 
-Any BPS patcher (Flips, or a browser ROM patcher) can apply a `.bps` from Releases to the official `AURORAOS.BIN` of the release named above. Plugins can be copied straight into `SD:/Aurora/amenu/`.
+Any BPS patcher (Flips, or a browser ROM patcher) can apply a
+`.bps` from Releases to the official `AURORAOS.BIN` of the release named above. Plugins can be copied straight into `SD:/Aurora/amenu/`.
+
+## Licence
+
+Borealis-Catalog is by **ThatGirlLeyley** ([@blankedblaze-a11y](https://github.com/blankedblaze-a11y)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). The patches change AuroraOS, which is GPL-3.0 by TeamAuroraOS. If you share a patch, credit ThatGirlLeyley and TeamAuroraOS and keep the GPL-3.0 licence.
