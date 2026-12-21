@@ -30,3 +30,13 @@ Any BPS patcher (Flips, or a browser ROM patcher) can apply a
 ## Licence
 
 Borealis-Catalog is by **ThatGirlLeyley** ([@blankedblaze-a11y](https://github.com/blankedblaze-a11y)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). The patches change AuroraOS, which is GPL-3.0 by TeamAuroraOS. If you share a patch, credit ThatGirlLeyley and TeamAuroraOS and keep the GPL-3.0 licence.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/?repos=ThatGirlLeyley%2FBorealis-Catalog&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis-Catalog&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis-Catalog&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis-Catalog&type=date&legend=top-left" />
+  </picture>
+</a>
