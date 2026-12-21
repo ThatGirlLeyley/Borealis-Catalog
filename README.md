@@ -9,9 +9,7 @@ The patches and plugins that [Borealis](https://github.com/ThatGirlLeyley/Boreal
 Fixed builds of AuroraOS, made from the official `AURORAOS.BIN` of one release.
 Each is a small `.bps` patch in this repo's Releases, checked by SHA-256 before and after patching.
 
-| Patch | For | What it fixes |
-|---|---|---|
-| Network + camera fixes | Beta 8 v0.1.7-everest | Big network sends work (Lighthouse needs this); New 2DS XL camera the right way up and brighter indoors |
+None for AuroraOS Beta 9 yet. The Beta 8 patch was removed because it only works on Beta 8. Beta 9 already includes the large Wi-Fi send fix and the older-model camera orientation fix.
 
 ## Plugins
 
@@ -20,12 +18,11 @@ Aurora Menu plugins
 
 ## Source
 
-AuroraOS is GPL-3.0. The changes these patches make are in `aurora_patch.py`: run `py aurora_patch.py <AuroraOS folder> status` to see them, or `apply <patch>` to make the same build yourself.
+AuroraOS is GPL-3.0. No patch source is published yet, because there are no patches for Beta 9.
 
 ## Using these without Borealis
 
-Any BPS patcher (Flips, or a browser ROM patcher) can apply a
-`.bps` from Releases to the official `AURORAOS.BIN` of the release named above. Plugins can be copied straight into `SD:/Aurora/amenu/`.
+Plugins can be copied straight into `SD:/Aurora/amenu/`. There are no patches for Beta 9.
 
 ## Licence
 
