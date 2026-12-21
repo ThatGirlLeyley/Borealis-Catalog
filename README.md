@@ -2,7 +2,7 @@
 
 # Borealis Catalog
 
-The patches and plugins that [Borealis](https://github.com/blankedblaze-a11y/Borealis) installs on AuroraOS. Borealis reads `catalog.json` from here.
+The patches and plugins that [Borealis](https://github.com/ThatGirlLeyley/Borealis) installs on AuroraOS. Borealis reads `catalog.json` from here.
 
 ## Patches
 
@@ -29,7 +29,7 @@ Any BPS patcher (Flips, or a browser ROM patcher) can apply a
 
 ## Licence
 
-Borealis-Catalog is by **ThatGirlLeyley** ([@blankedblaze-a11y](https://github.com/blankedblaze-a11y)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). The patches change AuroraOS, which is GPL-3.0 by TeamAuroraOS. If you share a patch, credit ThatGirlLeyley and TeamAuroraOS and keep the GPL-3.0 licence.
+Borealis-Catalog is by **ThatGirlLeyley** ([@ThatGirlLeyley](https://github.com/ThatGirlLeyley)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). The patches change AuroraOS, which is GPL-3.0 by TeamAuroraOS. If you share a patch, credit ThatGirlLeyley and TeamAuroraOS and keep the GPL-3.0 licence.
 
 ## ⭐ Star History
 
